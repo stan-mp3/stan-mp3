@@ -1,5 +1,4 @@
-<img width="736" height="660" alt="hate" src="https://github.com/user-attachments/assets/556a415b-125e-45d1-80df-e9b42246fba9" />
-
+<img width="735" height="704" alt="IMG_4389" src="https://github.com/user-attachments/assets/8a7bbb82-4114-48c0-abf4-0908a3165a43" />
 <!--
 **stan-mp3/stan-mp3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -13,3 +12,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
