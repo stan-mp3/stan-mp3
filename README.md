@@ -1,9 +1,9 @@
 <p align="center">
- <img src=https://komarev.com/ghpvc/?username=stan-mp3&label=welcomed+to+white+space&color=gray />
+ <img src=https://komarev.com/ghpvc/?username=stan-mp3&label=welcomed+to+white+space&color=black />
 </p>
 
 <p align="center">
-<img width="500" height="500" alt="IMG_4389" src="https://github.com/user-attachments/assets/1239d12a-60ec-43e9-9c9c-fde413ae39a3" />
+<img width="400" height="400" alt="IMG_4389" src="https://github.com/user-attachments/assets/1239d12a-60ec-43e9-9c9c-fde413ae39a3" />
 </p>
 
 <!--
