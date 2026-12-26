@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/" alt="welcomed to white space" />
+ <img src="(https://github.com/stan-mp3)" alt="welcomed to white space" &style=flat-square />
 </p>
 
 <p align="center">
