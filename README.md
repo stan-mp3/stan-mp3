@@ -1,4 +1,6 @@
-<img width="735" height="704" alt="IMG_4389" src="https://github.com/user-attachments/assets/8a7bbb82-4114-48c0-abf4-0908a3165a43" />
+![Welcomed to white space](https://komarev.com)
+<img width="750" height="882" alt="Untitled26_20261226015353" src="https://github.com/user-attachments/assets/bd8938fc-e2d6-485e-a61a-fa009ead9c2f" />
+
 <!--
 **stan-mp3/stan-mp3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
