@@ -1,5 +1,5 @@
 <p align="center">
-![](https://komarev.com/ghpvc/?username=stan-mp3) &color=gray)
+![](https://komarev.com/ghpvc/?username=stan-mp3)&color=gray)
 </p>
 
 <p align="center">
