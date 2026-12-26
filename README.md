@@ -1,5 +1,5 @@
 <p align="center">
- <img src=https://komarev.com/ghpvc/?username=stan-mp3&label=welcomed+to+white+space&color=black />
+ <img src=https://komarev.com/ghpvc/?username=stan-mp3&label=welcomed+to+white+space&color=white />
 </p>
 
 <p align="center">
